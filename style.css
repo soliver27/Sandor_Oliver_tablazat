@@ -38,6 +38,9 @@ tbody td {
 tbody tr:nth-child(even) {
   background-color: #f1f1f1;
 }
+ 
+
+
 
 /* Mobil nézet: táblázat marad egyben, csak vízszintesen görgethető */
 @media (max-width: 600px) {
